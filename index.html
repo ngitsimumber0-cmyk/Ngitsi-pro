@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081b3a">
+<title>NGITSI PRO — Vente des produits</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brandmark">NP</div>
+  <div><h1>NGITSI <span>PRO</span></h1><p>VENTE DES PRODUITS</p></div>
+  <button id="installBtn" class="install hidden">Installer</button>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">BOUTIQUE EN LIGNE</p>
+    <h2>Trouvez vos produits<br><em>en toute simplicité.</em></h2>
+    <p>Choisissez vos articles et envoyez votre commande directement sur WhatsApp.</p>
+  </section>
+  <section class="tools">
+    <input id="search" type="search" placeholder="Rechercher un produit…">
+    <select id="currency" aria-label="Devise"><option value="FC">Prix en FC</option><option value="USD">Prix en USD</option></select>
+  </section>
+  <section><div class="section-head"><h2>Nos produits</h2><span id="count">0 article</span></div><div id="products" class="products"></div></section>
+  <section class="cart">
+    <div class="section-head"><h2>Mon panier</h2><span id="cartCount">0 article</span></div>
+    <div id="cartItems" class="cart-items">Votre panier est vide.</div>
+    <div class="total"><span>Total estimé</span><strong id="total">0 FC</strong></div>
+    <button id="orderBtn" class="primary" disabled>Commander sur WhatsApp</button>
+  </section>
+  <section class="admin">
+    <details>
+      <summary>Administration de la boutique</summary>
+      <p class="hint">Les produits sont enregistrés sur ce téléphone/navigateur. Pour partager le même catalogue avec tous les clients, il faudra ensuite connecter une base de données en ligne.</p>
+      <div id="loginArea">
+        <input id="pin" type="password" inputmode="numeric" placeholder="Code administrateur (4 chiffres)">
+        <button id="loginBtn" class="secondary">Ouvrir l'administration</button>
+      </div>
+      <div id="adminArea" class="hidden">
+        <h3>Ajouter / modifier un produit</h3>
+        <input id="pName" placeholder="Nom du produit">
+        <textarea id="pDesc" placeholder="Description courte"></textarea>
+        <div class="two"><input id="pFC" type="number" min="0" placeholder="Prix FC"><input id="pUSD" type="number" min="0" step="0.01" placeholder="Prix USD"></div>
+        <input id="pImage" type="file" accept="image/*">
+        <button id="saveProduct" class="primary">Enregistrer le produit</button>
+        <button id="cancelEdit" class="secondary hidden">Annuler la modification</button>
+        <h3>Produits enregistrés</h3><div id="adminProducts"></div>
+        <button id="logoutBtn" class="secondary">Fermer l'administration</button>
+      </div>
+    </details>
+  </section>
+</main>
+<footer>© <span id="year"></span> NGITSI PRO · Boutique en ligne</footer>
+<script src="app.js"></script>
+</body>
+</html>

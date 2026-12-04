@@ -1,0 +1,10 @@
+{
+  "name": "NGITSI PRO — Vente des produits",
+  "short_name": "NGITSI PRO",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#081b3a",
+  "description": "Boutique NGITSI PRO",
+  "icons": []
+}
